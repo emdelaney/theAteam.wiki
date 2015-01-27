@@ -1,9 +1,9 @@
 # The A-Team Charter
-## (Team A1)
+(Team A1)
 
-### Matthew Delaney
-### Matthew Young
-### Daniel Ehmig
+* Matthew Delaney
+* Daniel Ehmig
+* Matthew Young
 
 ## Our Mission:
 # “To realign social assumptions with empirical social data.”
@@ -43,7 +43,7 @@ Before pushing data to the remote git repository's master branch, a team member 
 * Locally, merge the feature branch with the master branch. Run all test suites.
 
 ### The Intervention/ “We Need to Talk” Protocol
-	Team members shall attend the Thursday meetings, when they occur, promptly at 1:00 pm (or other negotiated start time). Tardiness for such meetings is not tolerated, as the short duration of the meetings necessitates full utilization of the time for productive work. In addition, team members shall complete all work that was promised by the start of the meeting. If a team member is at least 5 minutes late to any 2 meetings or fails to deliver on promises, the team shall:
+Team members shall attend the Thursday meetings, when they occur, promptly at 1:00 pm (or other negotiated start time). Tardiness for such meetings is not tolerated, as the short duration of the meetings necessitates full utilization of the time for productive work. In addition, team members shall complete all work that was promised by the start of the meeting. If a team member is at least 5 minutes late to any 2 meetings or fails to deliver on promises, the team shall:
 
 * Level One: Discuss the issue with the offending team member to bring to light any extraordinary circumstances that may have prompted the tardiness or missed deliverable. Otherwise, communicate with the individual and the team on whether the meeting time needs to be scheduled on a different time and date. Regarding missed promises, the offending team member shall be honest with the group about why they failed to deliver on the promised work. In that case, work loads should be rebalanced accordingly.
 
