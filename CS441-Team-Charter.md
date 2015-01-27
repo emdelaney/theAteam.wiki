@@ -5,8 +5,7 @@
 * Daniel Ehmig
 * Matthew Young
 
-## Our Mission:
-# “To realign social assumptions with empirical social data.”
+## Our Mission: “To realign social assumptions with empirical social data.”
 
 ## What We Value
 * Version Control is our friend. Code will be checked in early and often.
@@ -17,9 +16,10 @@
 * Our products are easily extendable and modular.
 * We value dynamic solutions, particularly ones that adapt to changes in the data.
 
-## Our coding standard is simple:
+Our coding standard is simple:
 * “If a particular section of code exhibits the slightest hint of weirdness, write a comment explaining it.”
 * “A single comment can explain more than one line of code.”
+
 ## Operating Strategies
 * On grades. "The team shall work to achieve an A or higher on every graded deliverable for the project."
 * On team communication. "All team members shall communicate early and often, particularly when a change to any written plan or documentation is required. Team communication shall be primarily through email, with texts reserved for communication necessitating urgent an urgent response (< 5 minutes).”
@@ -28,6 +28,7 @@
 * On responsibilities. “Each team member will work independently on separate components, integrating them into the version control system after completion. Each team member shall complete their work on time and only promise what one can actually deliver. Each team member shall document their piece of the project.”
 * On feedback. “Feedback on project deliverables shall be done in person in order to avoid miscommunication. As an alternative, feedback can be provided through email with screenshots, if possible. Feedback shall be in the form of constructive and descriptive criticism in addition to ideas that improve the project.”
 * On conflict. “Small team conflicts shall be resolved through email. Larger conflicts shall be discussed in person, preferably in a group meeting.”
+
 ## Roles and Responsibilities
 This section describes the key roles supporting the project. Our group will organize based on subject matter experts; no one will have exclusive control or responsibility over a given domain. Rather than be responsible for any particular area, SMEs will provide advice and assistance in their area of expertise when another team member requires assistance. 
 * Statistics and Data interpretation: Matt Delaney, specialized in knowing how to create meaningful data representations.
