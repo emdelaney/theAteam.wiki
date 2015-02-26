@@ -31,4 +31,37 @@
 
 Note: This page is based on this test document: https://github.com/crenshaw/thelibrarians/wiki/Test-Session-Suite-0
 
+**Test Case Number**: A-1-01.
+
+**Author**: Daniel Ehmig.
+
+**Name**: "Visualizing Different Years"
+
+**Purpose**: When successful, this test demonstrates a bar graph visualization of the Dataset "Wife Should Help Husbands Career First" for years other than 1977 where data is available.
+
+**Precondition**: The computer is turned on, and the latest version of the Google Chrome browser is installed. The files from Test Case A-1-00 are already downloaded to the computer. The MAVERICK tool is already loaded on the Google Chrome browser in the postcondition state from Test Case A-1-00.
+
+**Steps**: 
+
+1. With the MAVERICK page in the exact postcondition state from Test Case A-1-00, select a value from the Year drop-down menu above the graph and to the right.
+1. The value should be distinct from 1977.
+
+
+**Postcondition**: With a value distinct from 1977 selected, the graph will display the following values for the bars for each particular year value:
+
+
+|Year |Strongly Disagree |Disagree |Agree |Strongly Agree|
+|:---:|:----------------:|:-------:|:----:|:------------:|
+|1985 |6.6               |30.3     |47    |16.1          |
+|1986 |6.2               |29.6     |47.5  |16.8          |
+|1988 |4.5               |26.6     |48.6  |20.3          |
+|1989 |5.2               |22.8     |51.1  |20.9          |
+|1990 |3.5               |25       |51.4  |20.1          |
+|1991 |3.1               |26.2     |51.1  |19.6          |
+|1993 |3.4               |19.8     |56.2  |20.6          |
+|1994 |3.1               |17.9     |56.9  |22.1          |
+|1996 |3                 |17.2     |55.4  |24.4          |
+|1998 |2.6               |16.2     |56.2  |25.1          |
+
+----
 
