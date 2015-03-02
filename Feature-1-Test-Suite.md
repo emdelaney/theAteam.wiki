@@ -12,7 +12,7 @@
 
 **Purpose**: When successful, this test demonstrates a bar graph visualization of the "Wife Should Help Husbands Career First" Dataset for the year 1977.
 
-**Precondition**: The computer is turned on and has an active connection to the Internet. The computer has the latest version of the Google Chrome browser installed. The publicly accessible GitHub site is not down.
+**Precondition**: The computer is turned on and has an active connection to the Internet. The computer has the latest version of the Google Chrome browser installed. The test **should fail** on Chrome versions below 38. Verify that you are using the latest version of Chrome (> 38) before proceeding. The publicly accessible GitHub site is not down.
 
 **Steps**: 
 
@@ -39,7 +39,7 @@ Note: This page is based on this test document: https://github.com/crenshaw/thel
 
 **Purpose**: When successful, this test demonstrates a bar graph visualization of the Dataset "Wife Should Help Husbands Career First" for years other than 1977 where data is available.
 
-**Precondition**: The computer is turned on, and the latest version of the Google Chrome browser is installed. The files from Test Case A-1-00 are already downloaded to the computer. The MAVERICK tool is already loaded on the Google Chrome browser in the postcondition state from Test Case A-1-00.
+**Precondition**: The computer is turned on, and the latest version of the Google Chrome browser is installed. The test **should fail** on Chrome versions below 38. The files from Test Case A-1-00 are already downloaded to the computer. The MAVERICK tool is already loaded on the Google Chrome browser in the postcondition state from Test Case A-1-00.
 
 **Steps**: 
 
@@ -64,4 +64,3 @@ Note: This page is based on this test document: https://github.com/crenshaw/thel
 |1998 |2.6               |16.2     |56.2  |25.1          |
 
 ----
-
