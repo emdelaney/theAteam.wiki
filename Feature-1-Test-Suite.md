@@ -4,7 +4,7 @@
 
 ### Tests
 
-**Test Case Number**: A-1-00.
+**Test Case Number**: A1-1-00.
 
 **Author**: Daniel Ehmig.
 
@@ -31,7 +31,7 @@
 
 Note: This page is based on this test document: https://github.com/crenshaw/thelibrarians/wiki/Test-Session-Suite-0
 
-**Test Case Number**: A-1-01.
+**Test Case Number**: A1-1-01.
 
 **Author**: Daniel Ehmig.
 
