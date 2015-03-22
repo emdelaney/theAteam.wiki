@@ -6,13 +6,16 @@
 
 **Test Case Number**: A1-2-00.
 
-**Author**: Daniel Ehmig.
+**Author**: Daniel Ehmig et al.
 
 **Name**: “A tour through time, all at 88 miles per hour”
 
 **Purpose**: When successful, this test demonstrates that the visualization over time animation is functioning correctly for the dataset "Wife Should Help Husbands Career First".
 
-**Precondition**: The computer is turned on and has an active connection to the Internet. The computer has the latest version of the Google Chrome browser installed. The test **should fail** on Chrome versions below 38. Verify that you are using the latest version of Chrome (> 38) before proceeding. The publicly accessible GitHub site is not down.
+**Preconditions**:
+1. The computer is turned on and has an active connection to the Internet.
+1. The computer has the latest version of the Google Chrome browser installed. The test **should fail** on Chrome versions below 38. Verify that you are using the latest version of Chrome (> 38) before proceeding.
+1. The publicly accessible GitHub site is not down.
 
 **Steps**: 
 
@@ -29,7 +32,7 @@
 
 
 
-**Postcondition**: The bar graph animates through each year until the year 1998. The graph animates through the years 1977, 1985, 1986, 1988, 1989, 1990, 1991, 1993, 1994, 1996, and 1998 in that order, updating the graph with each passing year. The animation stops at the year 1998.  If insufficient attention was paid to the animation to correctly notice each year, the play button can be clicked again to restart the animation.
+**Postcondition**: The bar graph animates through each year until the year 1998. The graph animates through the years 1977, 1985, 1986, 1988, 1989, 1990, 1991, 1993, 1994, 1996, and 1998 in that order, updating the graph with each passing year. The animation stops at the year 1998.  If the animation moved to quickly to notice all years, the play button can be clicked again to restart the animation.
 
 ----
 
@@ -43,14 +46,15 @@ Note: This page is based on this test document: https://github.com/crenshaw/thel
 
 **Purpose**: When successful, this test demonstrates that the visualization over time animation can be stopped at any year with the play/pause button.
 
-**Precondition**: The computer is turned on, and the latest version of the Google Chrome browser is installed. The test **should fail** on Chrome versions below 38. The files from Test Case A1-2-00 are already downloaded to the computer. The MAVERICK tool is already loaded on the Google Chrome browser in the postcondition state from Test Case A1-2-00.
+**Preconditions**: 
+1. The computer is turned on, and the latest version of the Google Chrome browser is installed. The test **should fail** on Chrome versions below 38. 
+1. The files from Test Case A1-2-00 are already downloaded to the computer. 
+2. The MAVERICK tool is already loaded on the Google Chrome browser in the postcondition state from Test Case A1-2-00.
 
 **Steps**: 
 
 1. With the MAVERICK page in the exact postcondition state from Test Case A1-2-00, click the play icon again.
-1. Before the animation reaches the final year, click the button, which has now changed to display the pause icon, again.
-
-
+1. Before the animation reaches the final year, click the play/pause button, which has now changed to display the pause icon.
 
 **Postcondition**: The animation stops at whatever year was being displayed when the pause icon was clicked.
 
@@ -64,16 +68,16 @@ Note: This page is based on this test document: https://github.com/crenshaw/thel
 
 **Purpose**: When successful, this test demonstrates that a dataset distinct from "Wife Should Help Husbands Career First" can be displayed on the bar graph.
 
-**Precondition**: The computer is turned on, and the latest version of the Google Chrome browser is installed. The test **should fail** on Chrome versions below 38. The files from Test Case A1-2-00 are already downloaded to the computer. The MAVERICK tool is already loaded on the Google Chrome browser in the postcondition state from Test Case A1-2-01.
+**Precondition**:
+1. The computer is turned on, and the latest version of the Google Chrome browser is installed. The test **should fail** on Chrome versions below 38. 
+1. The files from Test Case A1-2-00 are already downloaded to the computer.
+1. The MAVERICK tool is already loaded on the Google Chrome browser in the postcondition state from Test Case A1-2-01 or A1-2-00.
 
 **Steps**: 
 
 1. With the MAVERICK page in the exact postcondition state from Test Case A1-2-01 or Test Case A1-2-00, select the dataset “Homosexual Sex Relations” from the drop-down menu labeled “Dataset”.
 
-
-
-
-**Postcondition**: The graph now displays response data for the dataset “Homosexual Sex Relations” for the year 1973. The following data should be displayed in the graph, to one’s best approximation for each bar’s position:
+**Postcondition**: The graph now displays response data for the dataset “Homosexual Sex Relations” for the year 1973. Confirm that the graph data bars represent approximately the following values:
 
 
 |Not Wrong at All |Sometimes Wrong |Almost Always Wrong |Always Wrong |
