@@ -13,6 +13,7 @@
 **Purpose**: When successful, this test demonstrates that the visualization over time animation is functioning correctly for the dataset "Wife Should Help Husbands Career First".
 
 **Preconditions**:
+
 1. The computer is turned on and has an active connection to the Internet.
 1. The computer has the latest version of the Google Chrome browser installed. The test **should fail** on Chrome versions below 38. Verify that you are using the latest version of Chrome (> 38) before proceeding.
 1. The publicly accessible GitHub site is not down.
@@ -47,6 +48,7 @@ Note: This page is based on this test document: https://github.com/crenshaw/thel
 **Purpose**: When successful, this test demonstrates that the visualization over time animation can be stopped at any year with the play/pause button.
 
 **Preconditions**: 
+
 1. The computer is turned on, and the latest version of the Google Chrome browser is installed. The test **should fail** on Chrome versions below 38. 
 1. The files from Test Case A1-2-00 are already downloaded to the computer. 
 2. The MAVERICK tool is already loaded on the Google Chrome browser in the postcondition state from Test Case A1-2-00.
@@ -68,7 +70,8 @@ Note: This page is based on this test document: https://github.com/crenshaw/thel
 
 **Purpose**: When successful, this test demonstrates that a dataset distinct from "Wife Should Help Husbands Career First" can be displayed on the bar graph.
 
-**Precondition**:
+**Preconditions**:
+
 1. The computer is turned on, and the latest version of the Google Chrome browser is installed. The test **should fail** on Chrome versions below 38. 
 1. The files from Test Case A1-2-00 are already downloaded to the computer.
 1. The MAVERICK tool is already loaded on the Google Chrome browser in the postcondition state from Test Case A1-2-01 or A1-2-00.
