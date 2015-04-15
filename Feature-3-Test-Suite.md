@@ -42,7 +42,7 @@ Note: This page is based on this test document: https://github.com/crenshaw/thel
 
 **Test Case Number**: A1-3-01.
 
-**Author**: Daniel Ehmig.
+**Author**: Daniel Ehmig et al.
 
 **Name**: “Ugh, the annoying independent has something say too”
 
