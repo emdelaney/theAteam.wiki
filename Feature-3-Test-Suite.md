@@ -20,7 +20,7 @@
 
 **Steps**: 
 
-1.Navigate to the following GitHub repository: https://github.com/emdelaney/theAteam.
+1. Navigate to the following GitHub repository: https://github.com/emdelaney/theAteam.
 1. Switch to the “Master” branch if it is not already shown.
 1. Download the entire branch as a .zip file, using the “Download ZIP” button on the right sidebar of the page.
 1. Extract and open the downloaded .zip file.
@@ -64,6 +64,6 @@ Note: This page is based on this test document: https://github.com/crenshaw/thel
 1. Press the Play icon again to continue the animation.
 
 
-**Postcondition**: The animation continues from whatever was shown when the ‘Independent’ filter was selected. The continued animation uses the new filtering combination of ‘Strong Republican’ and ‘Independent.’
+**Postcondition**: The animation continues from whatever year was shown when the ‘Independent’ filter was selected. The continued animation uses the new filtering combination of ‘Strong Republican’ and ‘Independent.’
 
 ----
